@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session numbering",
+    "description": "Assigns each session a stable 'Session NN:' number by creation order, shows a red number badge before the first user message, and injects the numbering rule into the system prompt.",
+    "detail": "docs/DETAIL.md"
+  }
+}
