@@ -1,4 +1,6 @@
-# @local/dsh-session-number
+# dsh-session-number(V2)
+
+> 内部包名仍为 `@local/dsh-session-number`（保持不变以免破坏已装插件），此处为插件市场/管理器显示名称。
 
 DeepSeek Harness（DSH）的**全局会话编号插件**。给每个会话按创建顺序分配一个稳定编号「会话NN：」，并让编号在 Web 界面、会话标题和系统提示词里全局可用；同一会话内多轮提问再追加二级编号「会话NN-K：」。
 
