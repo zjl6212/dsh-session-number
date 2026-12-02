@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Session numbering",
-    "description": "Assigns each session a stable 'Session NN:' number by creation order, shows a red number badge before the first user message, and injects the numbering rule into the system prompt.",
+    "description": "Assigns each session a stable 'Session NN:' number by creation order, adds a second-level 'Session NN-K:' number to each follow-up question in the same session, auto-generates a content summary for placeholder titles, shows red number badges before user messages, and injects the numbering rule into the system prompt.",
     "detail": "docs/DETAIL.md"
   }
 }
